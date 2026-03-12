@@ -1,0 +1,67 @@
+{
+  "name": "SalesData",
+  "type": "object",
+  "properties": {
+    "product_name": {
+      "type": "string",
+      "description": "Name of the product sold"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Electronics",
+        "Clothing",
+        "Food & Beverage",
+        "Home & Garden",
+        "Sports",
+        "Beauty",
+        "Books",
+        "Automotive"
+      ],
+      "description": "Product category"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Sale amount in dollars"
+    },
+    "quantity": {
+      "type": "integer",
+      "description": "Number of units sold"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "description": "Sales region"
+    },
+    "sale_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the sale"
+    },
+    "customer_name": {
+      "type": "string",
+      "description": "Customer name"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "pending",
+        "refunded"
+      ],
+      "default": "completed",
+      "description": "Order status"
+    }
+  },
+  "required": [
+    "product_name",
+    "amount",
+    "sale_date"
+  ]
+}
